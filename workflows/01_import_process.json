@@ -37,6 +37,12 @@
               "name": "sample_size",
               "value": 500,
               "type": "number"
+            },
+            {
+              "id": "a3",
+              "name": "started_at",
+              "value": "={{ $now.toMillis() }}",
+              "type": "number"
             }
           ]
         },
@@ -60,7 +66,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ sample_size: $json.sample_size, run_key: 'n8n-' + $execution.id }) }}"
+        "jsonBody": "={{ JSON.stringify({ sample_size: $json.sample_size, run_key: 'n8n-' + $execution.id + '-' + $json.started_at }) }}"
       },
       "retryOnFail": true,
       "maxTries": 3,

@@ -1,11 +1,13 @@
 # Screenshots
 
-`overview.png` and `review.png` are included. Add your own n8n captures here:
+| File | Shows |
+|---|---|
+| `overview.png`, `review.png` | Campaign Desk |
+| `01-import.png` | Workflow 01, import and scoring |
+| `02-ai-drafts.png` | Workflow 02, three drafts generated |
+| `03-approval.png` | Workflow 03, drafts waiting for review |
+| `04-report.png` | Workflow 04, report created |
+| `error-handling.png` | Workflow 01 given invalid input, taking the error branch |
 
-- `01-import.png`: workflow 01 after a successful run
-- `02-ai-drafts.png`: workflow 02 after a successful run
-- `03-approval.png`: workflow 03 after a run
-- `04-report.png`: workflow 04 after a successful run
-- `error-handling.png`: workflow 01 with `sample_size` 0
-
-Capture only the page, with no taskbar, bookmarks or email address.
+The workflow captures were taken in a separate, temporary n8n instance running the same
+workflows on a copy of the data.

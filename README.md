@@ -41,6 +41,28 @@ flowchart LR
 
 More detail: [docs/architecture.md](docs/architecture.md).
 
+## Workflows
+
+**01 - Import and scoring**
+
+![Workflow 01](docs/screenshots/01-import.png)
+
+**02 - AI drafts**
+
+![Workflow 02](docs/screenshots/02-ai-drafts.png)
+
+**03 - Approval notice**
+
+![Workflow 03](docs/screenshots/03-approval.png)
+
+**04 - Report**
+
+![Workflow 04](docs/screenshots/04-report.png)
+
+**Error handling:** invalid input is logged and stops the run.
+
+![Error handling](docs/screenshots/error-handling.png)
+
 ## Setup (Windows)
 
 Needs Python 3.11+, Node 24 and a Gemini API key.
