@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campaign Desk</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><img src="/static/favicon.svg" alt="" width="30" height="30"><span>Campaign Desk</span></div>
+  <nav aria-label="Main">
+    <a href="#overview" data-view="overview"><svg data-icon="grid"></svg><span>Overview</span></a>
+    <a href="#review" data-view="review"><svg data-icon="inbox"></svg><span>Review</span><b id="badge" hidden></b></a>
+    <a href="#activity" data-view="activity"><svg data-icon="activity"></svg><span>Activity</span></a>
+  </nav>
+</aside>
+<div class="main">
+  <header class="topbar">
+    <h1 id="title">Overview</h1>
+    <label class="picker"><span>Campaign</span><select id="campaign"></select></label>
+    <button class="btn" id="refresh" type="button"><svg data-icon="refresh"></svg>Refresh</button>
+    <button class="btn primary" id="export" type="button"><svg data-icon="download"></svg>Export report</button>
+  </header>
+  <p id="error" role="alert" hidden></p>
+  <main id="view"></main>
+</div>
+<dialog id="confirm">
+  <div class="dialog-icon" id="confirm-icon"></div>
+  <h2 id="confirm-title"></h2>
+  <p id="confirm-text"></p>
+  <form method="dialog">
+    <button class="btn" value="cancel">Cancel</button>
+    <button class="btn" id="confirm-ok" value="ok"></button>
+  </form>
+</dialog>
+<div id="tooltip" role="tooltip" hidden></div>
+<div id="toast" role="status" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
